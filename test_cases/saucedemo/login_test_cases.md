@@ -33,7 +33,7 @@
 | 1 | Открыть страницу авторизации `https://www.saucedemo.com/` | Отображается страница авторизации с полями Username и Password и кнопкой Login |
 | 2 | Ввести `standard_user` в поле Username | В поле Username отображается введённое имя пользователя |
 | 3 | Ввести `secret_sauce` в поле Password | Пароль введен в поле Password  |
-| 4 | Нажать кнопку Login | Выполнен переход на страницу каталога товаров (`https://www.saucedemo.com/inventory.html`) |
+| 4 | Нажать кнопку Login | Пользователь переходит на страницу каталога товаров |
 
 ## TC-SD-LG-002
 
@@ -218,6 +218,6 @@
 | 1 | Открыть страницу авторизации `https://www.saucedemo.com/` | Отображается страница авторизации с полями Username и Password и кнопкой Login |
 | 2 | Ввести `standard_user` в поле Username | В поле Username отображается введённое имя пользователя |
 | 3 | Ввести `secret_sauce` в поле Password | Пароль введен в поле Password  |
-| 4 | Нажать кнопку Login | Выполнен переход на страницу каталога товаров `https://www.saucedemo.com/inventory.html` |
-| 5 | Открыть боковое меню и нажать Logout | Выполнен переход на страницу авторизации `https://www.saucedemo.com/` |
-| 6 | Перейти на страницу каталога товаров напрямую по адресу `https://www.saucedemo.com/inventory.html`  | Пользователь остается на странице авторизации. Отображается сообщение об ошибке: "Epic sadface: You can only access '/inventory.html' when you are logged in." |
+| 4 | Нажать кнопку Login | Пользователь переходит на страницу каталога товаров |
+| 5 | Открыть боковое меню и нажать Logout | Пользователь переходит на страницу авторизации `https://www.saucedemo.com/` |
+| 6 | Перейти на страницу каталога товаров напрямую по адресу `https://www.saucedemo.com/inventory.html` | Пользователь остается на странице авторизации. Отображается сообщение об ошибке: "Epic sadface: You can only access '/inventory.html' when you are logged in." |
