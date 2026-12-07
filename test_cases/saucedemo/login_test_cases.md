@@ -205,4 +205,5 @@
 | # | Шаги | Ожидаемый результат |
 |---|---|---|
 | 1 | Открыть боковое меню и нажать Logout | Пользователь переходит на страницу авторизации |
-| 2 | Перейти на страницу каталога товаров напрямую по адресу `https://www.saucedemo.com/inventory.html` | Пользователь остается на странице авторизации. Отображается сообщение об ошибке: "Epic sadface: You can only access '/inventory.html' when you are logged in." |
+| 2 | Нажать кнопку Forward в браузере | Пользователь остается на странице авторизации. Отображается сообщение об ошибке: "Epic sadface: You can only access '/inventory.html' when you are logged in." |
+| 3 | Перейти на страницу каталога товаров напрямую по адресу `https://www.saucedemo.com/inventory.html` | Пользователь остается на странице авторизации. Отображается сообщение об ошибке: "Epic sadface: You can only access '/inventory.html' when you are logged in." |
