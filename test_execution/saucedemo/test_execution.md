@@ -67,7 +67,7 @@
 
 | Показатель | Результат |
 |---|---:|
-| Total Selected | 38 |
+| Total | 38 |
 | Passed | 27 |
 | Failed | 11 |
 | Blocked | 0 |
