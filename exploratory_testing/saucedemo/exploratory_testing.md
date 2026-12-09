@@ -22,7 +22,7 @@
 
 ## Наблюдения
 
-### NOTE-001. Cookie после 
+### NOTE-001. Cookie после авторизации
 
 ![alt text](scrn/note-001.png)
 
