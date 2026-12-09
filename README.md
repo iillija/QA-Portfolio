@@ -16,32 +16,31 @@
 
 Практический проект по ручному тестированию веб-приложения [SauceDemo](https://www.saucedemo.com/). Цель проекта — проверить основные пользовательские сценарии, выявить дефекты и подготовить тестовую документацию.
 
-**Объем тестирования:**
-- 38 тест-кейсов: 27 Passed, 11 Failed
-- 18 проверок по UI-чек-листу: 13 Passed, 5 Failed
-- 16 баг-репортов, из них 8 Major
-- сессия исследовательского тестирования
+**Объем тестирования:**  
+- 38 тест-кейсов
+- 18 проверок по UI-чек-листу
+- 16 баг-репортов
 
-**Тестовая документация:**  
+**Тестовая документация:**   
 *Планирование и анализ*  
 - [Тест-план](test_plans/saucedemo/test_plan.md)
-- [Требования](requirements/saucedemo/requirements.md)
-- [Тестовые сценарии](test_scenarios/saucedemo/test_scenarios.md)
+- [Требования (27 требований)](requirements/saucedemo/requirements.md)
+- [Тестовые сценарии (26 сценариев)](test_scenarios/saucedemo/test_scenarios.md)
 
 *Тест-кейсы по модулям*  
-- [Login](test_cases/saucedemo/login_test_cases.md)
-- [Inventory](test_cases/saucedemo/inventory_test_cases.md)
-- [Cart](test_cases/saucedemo/cart_test_cases.md)
-- [Checkout](test_cases/saucedemo/checkout_test_cases.md)
+- [Login (11 Passed)](test_cases/saucedemo/login_test_cases.md)
+- [Inventory (1 Passed, 4 Failed)](test_cases/saucedemo/inventory_test_cases.md)
+- [Cart (4 Passed, 5 Failed)](test_cases/saucedemo/cart_test_cases.md)
+- [Checkout (11 Passed, 2 Failed)](test_cases/saucedemo/checkout_test_cases.md)
 
 *Отчеты о проведении тестирования*  
-- [UI-чек-лист](check_lists/saucedemo/check_list.md)
-- [Выполнение тестов (Test Execution)](test_execution/saucedemo/test_execution.md)
-- [Исследовательское тестирование (Exploratory Testing)](exploratory_testing/saucedemo/exploratory_testing.md)
-- [Баг-репорты](bug_reports/saucedemo/bug_reports.md)  
+- [UI-чек-лист (13 Passed, 5 Failed)](check_lists/saucedemo/check_list.md)
+- [Выполнение тестов (27 Passed, 11 Failed)](test_execution/saucedemo/test_execution.md)
+- [Исследовательское тестирование](exploratory_testing/saucedemo/exploratory_testing.md)
+- [Баг-репорты (8 Major, 8 Minor)](bug_reports/saucedemo/bug_reports.md) 
 
 *Итоговый отчет*
-- [Итоговый отчёт (Test Summary)](test_summary/saucedemo/test_summary.md)
+- [Итоговый отчет](test_summary/saucedemo/test_summary.md)
 
 **Инструменты:**
 
