@@ -22,7 +22,7 @@
 - 16 баг-репортов, из них 8 Major
 - сессия исследовательского тестирования
 
-**Тестовая документация:**
+**Тестовая документация:**  
 *Планирование и анализ*  
 - [Тест-план](test_plans/saucedemo/test_plan.md)
 - [Требования](requirements/saucedemo/requirements.md)
@@ -48,7 +48,7 @@
 | Инструмент | Применение |  Пример использования |
 |---|---|---|
 | Chrome DevTools | Анализ Cookie и пользовательской сессии, проверка Browser Storage | [NOTE-002](exploratory_testing/saucedemo/exploratory_testing.md#note-002-изменение-cookie-на-другого-пользователя) <br> [TC-SD-CHK-013](test_cases/saucedemo/checkout_test_cases.md#tc-sd-chk-013) |
-| Charles Proxy | Анализ HTTP-трафика и кэширования ресурсов | [NOTE-004](exploratory_testing/saucedemo/exploratory_testing.md#note-004-кэширование-ресурсов), [NOTE-005](exploratory_testing/saucedemo/exploratory_testing.md#note-005-сетевые-запросы-при-работе-с-корзиной) |
+| Charles Proxy | Анализ HTTP-трафика и кэширования ресурсов | [NOTE-004](exploratory_testing/saucedemo/exploratory_testing.md#note-004-кэширование-ресурсов) <br> [NOTE-005](exploratory_testing/saucedemo/exploratory_testing.md#note-005-сетевые-запросы-при-работе-с-корзиной) |
 
 ### Тестирование API
 
