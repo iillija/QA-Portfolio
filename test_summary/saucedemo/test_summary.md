@@ -137,9 +137,42 @@
 | [BUG-SD-015](../../bug_reports/saucedemo/bug_reports.md#bug-sd-015) | Оформление заказа. Не удаётся завершить заказ нажатием Finish (error_user) | Major | Medium | Open |
 | [BUG-SD-016](../../bug_reports/saucedemo/bug_reports.md#bug-sd-016) | Авторизация. Переключение пользователя через изменение Cookie `session-username` позволяет перейти в другой аккаунт | Major | High | Open |
 
-## 4. Покрытие требований
+## 4. Матрица трассировки требований
 
-В проекте сформулировано 27 требований. Их покрытие распределяется следующим образом:
+| ID требования | ID тестового сценария | ID тест-кейса | Результат |
+|---|---|---|---|
+| REQ-SD-LG-001 | TS-SD-LG-001 | TC-SD-LG-001 | Passed |
+| REQ-SD-LG-002 | TS-SD-LG-001 | TC-SD-LG-001 | Passed |
+| REQ-SD-LG-003 | TS-SD-LG-002, TS-SD-LG-005 | TC-SD-LG-002, TC-SD-LG-003, TC-SD-LG-008, TC-SD-LG-009 | Passed |
+| REQ-SD-LG-004 | TS-SD-LG-003 | TC-SD-LG-004 | Passed |
+| REQ-SD-LG-005 | TS-SD-LG-004 | TC-SD-LG-005, TC-SD-LG-006, TC-SD-LG-007 | Passed |
+| REQ-SD-LG-006 | TS-SD-LG-006 | TC-SD-LG-010 | Passed |
+| REQ-SD-LG-007 | TS-SD-LG-007 | ET-SD-001 | Passed |
+| REQ-SD-LG-008 | TS-SD-LG-008 | TC-SD-LG-011 | Passed |
+| REQ-SD-INV-001 | TS-SD-INV-001 | TC-SD-INV-001 | Failed |
+| REQ-SD-INV-002 | TS-SD-INV-001 | TC-SD-INV-001 | Failed |
+| REQ-SD-INV-003 | TS-SD-INV-002 | TC-SD-INV-002, TC-SD-INV-003 | Failed |
+| REQ-SD-INV-004 | TS-SD-INV-003 | TC-SD-INV-004 | Failed |
+| REQ-SD-INV-005 | TS-SD-INV-004 | TC-SD-INV-005 | Passed |
+| REQ-SD-CART-001 | TS-SD-CART-001 | TC-SD-CART-001, TC-SD-CART-002, TC-SD-CART-006 | Failed |
+| REQ-SD-CART-002 | TS-SD-CART-001, TS-SD-CART-003 | TC-SD-CART-001, TC-SD-CART-002, TC-SD-CART-006 | Failed |
+| REQ-SD-CART-003 | TS-SD-CART-002 | TC-SD-CART-003, TC-SD-CART-004, TC-SD-CART-005, TC-SD-CART-007 | Failed |
+| REQ-SD-CART-004 | TS-SD-CART-001, TS-SD-CART-002, TS-SD-CART-003 | TC-SD-CART-001–TC-SD-CART-007 | Failed |
+| REQ-SD-CART-005 | TS-SD-CART-005 | TC-SD-CART-008 | Failed |
+| REQ-SD-CART-006 | TS-SD-CART-004 | TC-SD-CART-009 | Passed |
+| REQ-SD-CHK-001 | TS-SD-CHK-001 | TC-SD-CHK-001 | Passed |
+| REQ-SD-CHK-002 | TS-SD-CHK-002 | TC-SD-CHK-002 | Passed |
+| REQ-SD-CHK-003 | TS-SD-CHK-003 | TC-SD-CHK-002, TC-SD-CHK-003, TC-SD-CHK-004, TC-SD-CHK-005 | Failed |
+| REQ-SD-CHK-004 | TS-SD-CHK-004, TS-SD-CHK-005 | TC-SD-CHK-006, TC-SD-CHK-007 | Passed |
+| REQ-SD-CHK-005 | TS-SD-CHK-006 | TC-SD-CHK-008 | Failed |
+| REQ-SD-CHK-006 | TS-SD-CHK-007 | TC-SD-CHK-009, TC-SD-CHK-010 | Passed |
+| REQ-SD-CHK-007 | TS-SD-CHK-008 | TC-SD-CHK-011 | Passed |
+| REQ-SD-CHK-008 | TS-SD-CHK-009 | TC-SD-CHK-012, TC-SD-CHK-013 | Passed |
+
+**Примечания:**
+`TC-SD-CART-001–TC-SD-CART-007` - сокращённая запись диапазона тест-кейсов.
+
+### Покрытие требований по модулям
 
 | Модуль | Требований | Покрытие |
 |---|---:|---|
